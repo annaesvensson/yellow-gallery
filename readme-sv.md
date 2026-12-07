@@ -87,5 +87,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 ## Tack
 
 Detta tillägg innehåller [PhotoSwipe 4.1.2](https://github.com/dimsemenov/photoswipe) av Dmitry Semenov. Tack för det användbara biblioteket.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
