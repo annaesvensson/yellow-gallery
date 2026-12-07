@@ -1,6 +1,6 @@
 # Gallery 1.0.2
 
-Image gallery with popup. Developed by Anna Svensson.
+Image gallery with popup. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

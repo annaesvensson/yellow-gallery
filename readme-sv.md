@@ -1,6 +1,6 @@
 # Gallery 1.0.2
 
-Bildgalleri med popup. Utvecklad av Anna Svensson.
+Bildgalleri med popup. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
